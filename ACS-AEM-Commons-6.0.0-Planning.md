@@ -3,8 +3,9 @@ ACS Commons is problematic for use on AEM as a Cloud Service as it contains code
 In ACS Commons 6.0 it would be good to create two release variants, one that contains clean AEM as a Cloud Service code (passes Cloud Manager checks, and as much as reasonable aligns with best practices) and another that contains the "classic" features that still work on AEM 6.x.
 
 
-| Artifact | Classifier | AEM CS compat | AEM 6.x compat | Rename? | Artifact description | 
-| ---------- | --------- | ------------- | -------------- | ------------------- |
+
+| Artifact | Classifier | AEM CS compat | AEM 6.x compat | Rename?                  | Artifact description | 
+| ---------- | --------- | ------------- | -------------- | ------------------- |--------------------------|
 | content  | None       | Yes           | Yes            | content -> all | Deployment package for AEM CS | 
 | content  | classic    | No            | Yes            | content -> all | Deployment package for AEM 6.x | 
 | bundle   | None       | Yes           | Yes            | bundle -> core | Java bundle, also used as dep for APIs | 
