@@ -13,9 +13,11 @@ In ACS Commons 6.0 it would be good to create two release variants, one that con
 
 
 
+## Features
+
+This table lists features, and which artifact set they will reside in (AEM CS vs Classic vs Removed entirely)
 
 
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+
+| Feature | AEM CS | Classic | Remove completely |
+| ------- | ------ | ------- | -------|
