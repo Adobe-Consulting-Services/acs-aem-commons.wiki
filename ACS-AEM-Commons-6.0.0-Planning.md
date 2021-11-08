@@ -9,3 +9,12 @@ In ACS Commons 6.0 it would be good to create two release variants, one that con
 | content  | classic    | No            | Yes            | content -> all | Deployment package for AEM 6.x | 
 | bundle   | None       | Yes           | Yes            | bundle -> core | Java bundle, also used as dep for APIs | 
 | bundle   | classic    | No            | Yes            | bundle -> core | Java bundle, also used as dep for APIs | 
+
+
+
+
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
