@@ -4,7 +4,7 @@ In ACS Commons 6.0 it would be good to create two release variants, one that con
 
 
 | Artifact | Classifier | AEM CS compat | AEM 6.x compat | Rename? | Artifact description | 
-|----------|------------|---------------|----------------|----------------------|
+| ---------- | --------- | ------------- | -------------- | ------------------- |
 | content  | None       | Yes           | Yes            | content -> all | Deployment package for AEM CS | 
 | content  | classic    | No            | Yes            | content -> all | Deployment package for AEM 6.x | 
 | bundle   | None       | Yes           | Yes            | bundle -> core | Java bundle, also used as dep for APIs | 
