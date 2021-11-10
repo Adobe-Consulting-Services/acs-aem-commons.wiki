@@ -23,4 +23,5 @@ This table lists features, and which artifact set they will reside in (AEM CS vs
 
 | Feature | AEM CS | Classic | Remove completely | Reason, additional comments |
 | ------- | ------ | ------- | -------| ----- | 
-| Site map | No | Yes | No | Core Components in AEM CS now have a Sitemap |
+| Audit Log Search | Yes | Yes | No | AEMaaCS version should come with a CS compatible index definition |
+| Sitemap Generator | No | Yes | No | Core Components in AEM CS now have a Sitemap Generator (since 2.17.6) |
