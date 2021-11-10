@@ -17,6 +17,8 @@ In ACS Commons 6.0 it would be good to create two release variants, one that con
 
 This table lists features, and which artifact set they will reside in (AEM CS vs Classic vs Removed entirely)
 
+As this is a still in planning, expect this table to be frequently updated / changed.
+
 * [Deprecated features](https://adobe-consulting-services.github.io/acs-aem-commons/features/deprecated/index.html)
 * [RequireAEM](https://github.com/Adobe-Consulting-Services/acs-aem-commons/search?q=RequireAem)
 * [Incompatibility](https://adobe-consulting-services.github.io/acs-aem-commons/pages/compatibility.html#aem-as-a-cloud-service-feature-incompatibility)
