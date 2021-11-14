@@ -26,11 +26,12 @@ As this is a still in planning, expect this table to be frequently updated / cha
 | Feature | Area/Domain | AEM CS | Classic | Remove completely | Reason, additional comments |
 | ------- | ------ | ------ | ------- | -------| ----- | 
 | To be removed from CS | | | | | |
-| Bulk Workflow Manager v2 | Workflow | No | Yes | No | Incompatible with CS; included features may be valuable (Workflow Manager API) |
+| Bulk Workflow Manager v2 | Workflow | No | Yes | No | Incompatible with CS; included features may be valuable (Workflow Package Manager API) |
+| Ensure Oak Index | Search | No | Yes | No | Incompatible with CS; included functionality may be valuable (ExplainScoreServlet) |
 | File Fetcher Checks | #tbd | No | Yes | No | Incompatible with CS |
 | Health Checks | #tbd | No | Yes | No | Incompatible with CS |
-| Redirect Map Manager | Redirect | No | Yes | No | Incompatible with CS; don't confuse with Redirect Manager |
 | On-Deploy Scripts | Deployment | No | Yes | No | Incompatible with CS; what is the official replacement in CS? |
+| Redirect Map Manager | Redirect | No | Yes | No | Incompatible with CS; don't confuse with Redirect Manager |
 | Sitemap Generator | SEO | No | Yes | No | Core Components in AEM CS now have a Sitemap Generator (since 2.17.6) |
 | Not to be removed from CS | | | | | |
 | Audit Log Search | Auditing, Security | Yes | Yes | No | AEMaaCS version should come with a CS compatible index definition |
