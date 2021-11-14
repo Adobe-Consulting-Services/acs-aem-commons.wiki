@@ -27,9 +27,13 @@ As this is a still in planning, expect this table to be frequently updated / cha
 | ------- | ------ | ------ | ------- | -------| ----- | 
 | To be removed from CS | | | | | |
 | Bulk Workflow Manager v2 | Workflow | No | Yes | No | Incompatible with CS; included features may be valuable (Workflow Package Manager API) |
-| Ensure Oak Index | Search | No | Yes | No | Incompatible with CS; included functionality may be valuable (ExplainScoreServlet) |
-| File Fetcher Checks | #tbd | No | Yes | No | Incompatible with CS |
-| Health Checks | #tbd | No | Yes | No | Incompatible with CS |
+| Ensure Oak Index | Search | No | Yes | No | Incompatible with CS; included functionality may still be valuable (ExplainScoreServlet) |
+| File Fetcher | #tbd | No | Yes | No | Incompatible with CS |
+| Health Checks | Health Checks | No | Yes | No | Incompatible with CS |
+| MCP - Refresh Folder Thumbnails | Processes | No | Yes | No | Incompatible with CS's asset handling |
+| MCP - Tree Replication | Processes | No | Yes | No | Incompatible with CS's asset handling |
+| MCP Tools - MCP Asset Ingestion Tools | Processes | No | Yes | No | Incompatible with CS's asset handling |
+| MCP Tools - Refresh Asset Folder Thumbnails | Processes | No | Yes | No | Incompatible with CS's asset handling |
 | On-Deploy Scripts | Deployment | No | Yes | No | Incompatible with CS; what is the official replacement in CS? |
 | Redirect Map Manager | Redirect | No | Yes | No | Incompatible with CS; don't confuse with Redirect Manager |
 | Sitemap Generator | SEO | No | Yes | No | Core Components in AEM CS now have a Sitemap Generator (since 2.17.6) |
