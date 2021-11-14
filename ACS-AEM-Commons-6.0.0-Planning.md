@@ -23,7 +23,8 @@ As this is a still in planning, expect this table to be frequently updated / cha
 * [RequireAEM](https://github.com/Adobe-Consulting-Services/acs-aem-commons/search?q=RequireAem)
 * [Incompatibility](https://adobe-consulting-services.github.io/acs-aem-commons/pages/compatibility.html#aem-as-a-cloud-service-feature-incompatibility)
 
-| Feature | AEM CS | Classic | Remove completely | Reason, additional comments |
-| ------- | ------ | ------- | -------| ----- | 
-| Audit Log Search | Yes | Yes | No | AEMaaCS version should come with a CS compatible index definition |
-| Sitemap Generator | No | Yes | No | Core Components in AEM CS now have a Sitemap Generator (since 2.17.6) |
+| Feature | Area/Domain | AEM CS | Classic | Remove completely | Reason, additional comments |
+| ------- | ------ | ------ | ------- | -------| ----- | 
+| Audit Log Search | #tbd | Yes | Yes | No | AEMaaCS version should come with a CS compatible index definition |
+| Health Checks | #tbd | No | Yes | No | Incompatible with CS |
+| Sitemap Generator | #tbd | No | Yes | No | Core Components in AEM CS now have a Sitemap Generator (since 2.17.6) |
