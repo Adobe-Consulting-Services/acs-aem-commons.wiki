@@ -66,3 +66,4 @@ As this is a still in planning, expect this table to be frequently updated / cha
 
 | Feature | Area/Domain | Reason, additional comments |
 | ------- | ------ | ----- | 
+| Ensure Authorizable | Service User Creation | Replaced by Sling Repo Init |
