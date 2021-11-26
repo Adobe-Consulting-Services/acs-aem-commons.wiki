@@ -40,9 +40,14 @@ As this is a still in planning, expect this table to be frequently updated / cha
 | MCP Tools - Refresh Asset Folder Thumbnails | Processes | Incompatible with CS's asset handling |
 | On-Deploy Scripts | Deployment | Incompatible with CS; what is the official replacement in CS? |
 | Redirect Map Manager | Redirect | Incompatible with CS; don't confuse with Redirect Manager |
+| Remote Assets | Asset | Incompatible with CS |
 | Sitemap Generator | SEO | Core Components now have a Sitemap Generator (since 2.17.6); should this be removed or left in Classic? |
 | Syslog Integration | Log Distribution | Incompatible with CS |
 | Versioned Clientlibs | Caching | Incompatible with CS |
+| Workflow Processes - Brand Portal Sync | Workflows | Incompatible with CS |
+| Workflow Processes - Rendition Matter | Workflows | Incompatible with CS |
+| Workflow Processes - Rendition Watermarker | Workflows | Incompatible with CS |
+
 ## Features to be Cloud-only (AEM as a Cloud), not in AEM 6.x
 
 | Feature | Area/Domain | Reason, additional comments |
