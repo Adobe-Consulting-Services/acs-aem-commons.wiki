@@ -30,6 +30,7 @@ As this is a still in planning, expect this table to be frequently updated / cha
 | Ensure Oak Index | Search | No | Yes | No | Incompatible with CS; included functionality may still be valuable (ExplainScoreServlet) |
 | File Fetcher | #tbd | No | Yes | No | Incompatible with CS |
 | Health Checks | Health Checks | No | Yes | No | Incompatible with CS |
+| JSON Event Logger | Logging | No | Yes | No | Incompatible with CS |
 | MCP - Refresh Folder Thumbnails | Processes | No | Yes | No | Incompatible with CS's asset handling |
 | MCP - Tree Replication | Processes | No | Yes | No | Incompatible with CS's asset handling |
 | MCP Tools - MCP Asset Ingestion Tools | Processes | No | Yes | No | Incompatible with CS's asset handling |
