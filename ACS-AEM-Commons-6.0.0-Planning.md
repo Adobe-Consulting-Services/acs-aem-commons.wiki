@@ -23,20 +23,42 @@ As this is a still in planning, expect this table to be frequently updated / cha
 * [RequireAEM](https://github.com/Adobe-Consulting-Services/acs-aem-commons/search?q=RequireAem)
 * [Incompatibility](https://adobe-consulting-services.github.io/acs-aem-commons/pages/compatibility.html#aem-as-a-cloud-service-feature-incompatibility)
 
-| Feature | Area/Domain | AEM CS | Classic | Remove completely | Reason, additional comments |
-| ------- | ------ | ------ | ------- | -------| ----- | 
-| To be removed from CS | | | | | |
-| Bulk Workflow Manager v2 | Workflow | No | Yes | No | Incompatible with CS; included features may be valuable (Workflow Package Manager API) |
-| Ensure Oak Index | Search | No | Yes | No | Incompatible with CS; included functionality may still be valuable (ExplainScoreServlet) |
-| File Fetcher | #tbd | No | Yes | No | Incompatible with CS |
-| Health Checks | Health Checks | No | Yes | No | Incompatible with CS |
-| JSON Event Logger | Logging | No | Yes | No | Incompatible with CS |
-| MCP - Refresh Folder Thumbnails | Processes | No | Yes | No | Incompatible with CS's asset handling |
-| MCP - Tree Replication | Processes | No | Yes | No | Incompatible with CS's asset handling |
-| MCP Tools - MCP Asset Ingestion Tools | Processes | No | Yes | No | Incompatible with CS's asset handling |
-| MCP Tools - Refresh Asset Folder Thumbnails | Processes | No | Yes | No | Incompatible with CS's asset handling |
-| On-Deploy Scripts | Deployment | No | Yes | No | Incompatible with CS; what is the official replacement in CS? |
-| Redirect Map Manager | Redirect | No | Yes | No | Incompatible with CS; don't confuse with Redirect Manager |
-| Sitemap Generator | SEO | No | Yes | No | Core Components in AEM CS now have a Sitemap Generator (since 2.17.6) |
-| Not to be removed from CS | | | | | |
-| Audit Log Search | Auditing, Security | Yes | Yes | No | AEMaaCS version should come with a CS compatible index definition |
+
+## Features to be Classic-only (AEM 6.x), and not in AEM as a Cloud
+
+| Feature | Area/Domain | Reason, additional comments |
+| ------- | ------ | ----- | 
+| Bulk Workflow Manager v2 | Workflow | Incompatible with CS; included features may be valuable (Workflow Package Manager API) |
+| Ensure Oak Index | Search | Incompatible with CS; included functionality may still be valuable (ExplainScoreServlet) |
+| File Fetcher | #tbd | Incompatible with CS |
+| Health Checks | Health Checks | Incompatible with CS |
+| JSON Event Logger | Logging | Incompatible with CS |
+| MCP - Refresh Folder Thumbnails | Processes | Incompatible with CS's asset handling |
+| MCP - Tree Replication | Processes | Incompatible with CS's asset handling |
+| MCP Tools - MCP Asset Ingestion Tools | Processes | Incompatible with CS's asset handling |
+| MCP Tools - Refresh Asset Folder Thumbnails | Processes | Incompatible with CS's asset handling |
+| On-Deploy Scripts | Deployment | Incompatible with CS; what is the official replacement in CS? |
+| Redirect Map Manager | Redirect | Incompatible with CS; don't confuse with Redirect Manager |
+| Sitemap Generator | SEO | Core Components in AEM CS now have a Sitemap Generator (since 2.17.6) |
+
+
+## Features to be Cloud-only (AEM as a Cloud), not in AEM 6.x
+
+| Feature | Area/Domain | Reason, additional comments |
+| ------- | ------ | ----- | 
+
+
+## Features to be shared by Classic (AEM 6.x) and Cloud
+
+| Feature | Area/Domain | Reason, additional comments |
+| ------- | ------ | ----- | 
+| AEM Environment Indicator | Authoring | |
+| Audit Log Search | Auditing, Security | AEMaaCS version should come with a CS compatible index definition |
+| Dispatcher TTL | Caching | |
+| Sling Model Injectors | Sling Model Extension | |
+
+
+## Features to be removed completely in release 6 (deprecated, outdated, ...)
+
+| Feature | Area/Domain | Reason, additional comments |
+| ------- | ------ | ----- | 
