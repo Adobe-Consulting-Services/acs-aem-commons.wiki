@@ -29,6 +29,7 @@ As this is a still in planning, expect this table to be frequently updated / cha
 | Feature | Area/Domain | Reason, additional comments |
 | ------- | ------ | ----- | 
 | Bulk Workflow Manager v2 | Workflow | Incompatible with CS; included features may be valuable (Workflow Package Manager API) |
+| Dispatcher Flush UI | Caching | Incompatible with CS |
 | Ensure Oak Index | Search | Incompatible with CS; included functionality may still be valuable (ExplainScoreServlet) |
 | File Fetcher | #tbd | Incompatible with CS |
 | Health Checks | Health Checks | Incompatible with CS |
@@ -39,14 +40,13 @@ As this is a still in planning, expect this table to be frequently updated / cha
 | MCP Tools - Refresh Asset Folder Thumbnails | Processes | Incompatible with CS's asset handling |
 | On-Deploy Scripts | Deployment | Incompatible with CS; what is the official replacement in CS? |
 | Redirect Map Manager | Redirect | Incompatible with CS; don't confuse with Redirect Manager |
-| Sitemap Generator | SEO | Core Components in AEM CS now have a Sitemap Generator (since 2.17.6) |
-
-
+| Sitemap Generator | SEO | Core Components now have a Sitemap Generator (since 2.17.6); should this be removed or left in Classic? |
+| Syslog Integration | Log Distribution | Incompatible with CS |
+| Versioned Clientlibs | Caching | Incompatible with CS |
 ## Features to be Cloud-only (AEM as a Cloud), not in AEM 6.x
 
 | Feature | Area/Domain | Reason, additional comments |
 | ------- | ------ | ----- | 
-
 
 ## Features to be shared by Classic (AEM 6.x) and Cloud
 
@@ -57,8 +57,7 @@ As this is a still in planning, expect this table to be frequently updated / cha
 | Dispatcher TTL | Caching | |
 | Sling Model Injectors | Sling Model Extension | |
 
-
-## Features to be removed completely in release 6 (deprecated, outdated, ...)
+## Features to be removed completely in release 6 (deprecated, replaced by product, ...)
 
 | Feature | Area/Domain | Reason, additional comments |
 | ------- | ------ | ----- | 
