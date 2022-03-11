@@ -1,7 +1,7 @@
-ACS Commons v5.1.2 removed Critical Cloud Manager violations (due to use of @ProvideTypes) negating the need for more complex splitting of the ACS AEM Commons Project into 6.
+ACS Commons v5.1.2 removed Critical Cloud Manager violations (due to use of @ProvideTypes) negating the need for more complex splitting of the ACS AEM Commons Project into 6.5.
 
 
-## AEM 6.0 approach
+## ACS AEM Commons 6.0.0 release approach
 
 * Identify ACS Commons features marked as deprecated
    * Remove these features for AEM 6.0.0. Ensure there are no inter-feature dependencies. 
