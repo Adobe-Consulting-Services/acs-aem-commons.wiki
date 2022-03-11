@@ -1,23 +1,22 @@
-ACS Commons is problematic for use on AEM as a Cloud Service as it contains code that, while may not be used/usable/enable-able on AEM as a Cloud Service, it still exists in the code base and Cloud Manager flags it as problematic. Some of this code has no migration path to being supported in AEM as a Cloud Service, without change to the product itself - which is unlikely.
-
-In ACS Commons 6.0 it would be good to create two release variants, one that contains clean AEM as a Cloud Service code (passes Cloud Manager checks, and as much as reasonable aligns with best practices) and another that contains the "classic" features that still work on AEM 6.x.
+ACS Commons v5.1.2 removed Critical Cloud Manager violations (due to use of @ProvideTypes) negating the need for more complex splitting of the ACS AEM Commons Project into 6.
 
 
+## AEM 6.0 approach
 
-| Artifact | Classifier | AEM CS compat | AEM 6.x compat | Rename?                  | Artifact description | 
-| ---------- | --------- | ------------- | -------------- | ------------------- |--------------------------|
-| content  | None       | Yes           | Yes            | content -> all | Deployment package for AEM CS | 
-| content  | classic    | No            | Yes            | content -> all | Deployment package for AEM 6.x | 
-| bundle   | None       | Yes           | Yes            | bundle -> core | Java bundle, also used as dep for APIs | 
-| bundle   | classic    | No            | Yes            | bundle -> core | Java bundle, also used as dep for APIs | 
-
+* Identify ACS Commons features marked as deprecated
+   * Remove these features for AEM 6.0.0. Ensure there are no inter-feature dependencies. 
+* Identify any other features that violate BPA (Best Practice Analyzer)
+   * Review and determine if they should be removed in 6.0.0, or updated to not violate BPA
+   * Exception is the user of /etc/..
+* AEM 6.0.0 should attempt to be backward compat with AEM 5.x.x with the exception of full feature removal
+   * Exceptions to this will be reviewed on a one-off basis.
 
 
 ## Features
 
 This table lists features, and which artifact set they will reside in (AEM CS vs Classic vs Removed entirely)
 
-As this is a still in planning, expect this table to be frequently updated / changed.
+As this is a still in planning, expect this table to be frequently updated/changed.
 
 * [Deprecated features](https://adobe-consulting-services.github.io/acs-aem-commons/features/deprecated/index.html)
 * [RequireAEM](https://github.com/Adobe-Consulting-Services/acs-aem-commons/search?q=RequireAem)
